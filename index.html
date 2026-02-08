@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clima App - Pronóstico del Tiempo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header con toggle de tema -->
+        <header>
+            <h1>🌤️ WeatherHub</h1>
+            <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+                <span class="sun-icon">☀️</span>
+                <span class="moon-icon">🌙</span>
+            </button>
+        </header>
+
+        <!-- Formulario de búsqueda -->
+        <div class="search-box">
+            <button id="locationBtn" aria-label="Usar mi ubicación" title="Detectar mi ubicación">
+                <span><img src="assets/Imagenes/alfiler.png" alt="Ubicación" class="location-icon"></span>
+            </button>
+            <input 
+                type="text" 
+                id="cityInput" 
+                placeholder="Buscar ciudad... (ej: Lima, London, Tokyo)"
+                aria-label="Buscar ciudad"
+            >
+            <button id="searchBtn" aria-label="Buscar">
+                <span><img src="assets/Imagenes/lupa.png" alt="Buscar" class="search-icon"></span>
+            </button>
+        </div>
+
+        <!-- Mensaje de error -->
+        <div class="error-message" id="errorMessage"></div>
+
+        <!-- Loader -->
+        <div class="loader" id="loader">
+            <div class="spinner"></div>
+            <p>Cargando datos del clima...</p>
+        </div>
+
+        <!-- Tarjeta del clima -->
+        <div class="weather-card" id="weatherCard">
+            <div class="location">
+                <h2 id="cityName">---</h2>
+                <p id="country">---</p>
+            </div>
+
+            <div class="weather-main">
+                <img id="weatherIcon" src="" alt="Clima">
+                <div class="temperature">
+                    <h1 id="temp">--°</h1>
+                    <div class="temp-toggle">
+                        <button class="temp-btn active" id="celsiusBtn">°C</button>
+                        <span class="separator">|</span>
+                        <button class="temp-btn" id="fahrenheitBtn">°F</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="weather-description">
+                <p id="description">---</p>
+                <p id="feelsLike">Sensación térmica: --°</p>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <span class="icon">💧</span>
+                    <div>
+                        <p class="label">Humedad</p>
+                        <p class="value" id="humidity">--%</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">💨</span>
+                    <div>
+                        <p class="label">Viento</p>
+                        <p class="value" id="wind">-- km/h</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">🌡️</span>
+                    <div>
+                        <p class="label">Presión</p>
+                        <p class="value" id="pressure">-- hPa</p>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">👁️</span>
+                    <div>
+                        <p class="label">Visibilidad</p>
+                        <p class="value" id="visibility">-- km</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="update-time">
+                <p>Última actualización: <span id="updateTime">--:--</span></p>
+            </div>
+        </div>
+
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

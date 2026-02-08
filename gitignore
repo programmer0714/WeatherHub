@@ -1,0 +1,42 @@
+# ============================================
+# .gitignore para Clima App
+# ============================================
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Configuraciones del editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Node modules (si decides agregar npm en el futuro)
+node_modules/
+package-lock.json
+
+# Archivos de entorno (si usas variables de entorno)
+.env
+.env.local
+.env.production
+
+# Carpetas de build (para proyectos futuros)
+dist/
+build/
+
+# Archivos de backup
+*.bak
+*.backup
